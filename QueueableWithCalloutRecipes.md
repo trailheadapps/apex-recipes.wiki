@@ -20,7 +20,7 @@ https://sfdc.co/queueable-apex
 **Group** Async Apex Recipes
 
 
-**See** [RestClient](../Shared-Code/RestClient.md)
+**See** [RestClient](https://github.com/trailheadapps/apex-recipes/wiki/RestClient)
 
 ## Fields
 

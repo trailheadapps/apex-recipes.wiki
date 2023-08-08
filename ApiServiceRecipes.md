@@ -14,7 +14,7 @@ More on MockBin here: http://mockbin.org/
 
 **Inheritance**
 
-[RestClient](../Shared-Code/RestClient.md)
+[RestClient](https://github.com/trailheadapps/apex-recipes/wiki/RestClient)
  &gt; 
 ApiServiceRecipes
 
@@ -22,7 +22,10 @@ ApiServiceRecipes
 **Group** Integration Recipes
 
 
-**See** [RestClient, ApiServiceRecipesDataModel](RestClient, ApiServiceRecipesDataModel)
+**See** [RestClient](https://github.com/trailheadapps/apex-recipes/wiki/RestClient)
+
+
+**See** [ApiServiceRecipesDataModel](https://github.com/trailheadapps/apex-recipes/wiki/ApiServiceRecipesDataModel)
 
 ## Constructors
 ### `public ApiServiceRecipes()`

@@ -8,7 +8,7 @@ Demonstrates an interable REST API client that loads paginated records (strings)
 
 **Inheritance**
 
-[RestClient](../Shared-Code/RestClient.md)
+[RestClient](https://github.com/trailheadapps/apex-recipes/wiki/RestClient)
  &gt; 
 IterableApiClient
 

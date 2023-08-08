@@ -14,7 +14,7 @@ Comparator that lets you sort a list of SObject alphabetically based on a String
 **Group** Shared Code
 
 
-**See** [ListUtils](./ListUtils.md)
+**See** [ListUtils](https://github.com/trailheadapps/apex-recipes/wiki/ListUtils)
 
 ## Constructors
 ### `public SObjectStringFieldComparator(String fieldName)`

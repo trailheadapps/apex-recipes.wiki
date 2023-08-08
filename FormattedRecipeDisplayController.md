@@ -12,7 +12,7 @@ and syntax highlighting
 **Group** Shared Code
 
 
-**See** [ApexClassUtilities](./ApexClassUtilities.md)
+**See** [ApexClassUtilities](https://github.com/trailheadapps/apex-recipes/wiki/ApexClassUtilities)
 
 ## Methods
 ### `public static getRecipeCode(String recipeName)`

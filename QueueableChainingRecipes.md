@@ -20,7 +20,7 @@ https://sfdc.co/queueable-apex
 **Group** Async Apex Recipes
 
 
-**See** [QueueableRecipes](./QueueableRecipes.md)
+**See** [QueueableRecipes](https://github.com/trailheadapps/apex-recipes/wiki/QueueableRecipes)
 
 ## Methods
 ### `public static execute(QueueableContext context)`

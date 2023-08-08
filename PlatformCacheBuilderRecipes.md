@@ -31,7 +31,7 @@ The doLoad method is required by the CacheBuilder interface This method needs to
 **Group** Platform Cache Recipes
 
 
-**See** [CanTheUser](../Security-Recipes/CanTheUser.md)
+**See** [CanTheUser](https://github.com/trailheadapps/apex-recipes/wiki/CanTheUser)
 
 #### Example
 ```apex

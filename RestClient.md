@@ -19,7 +19,16 @@ https://sfdc.co/named-credentials
 **Group** Shared Code
 
 
-**See** [AtFutureRecipes, QueueableWithCalloutRecipes, ApiServiceRecipes, CalloutRecipes](AtFutureRecipes, QueueableWithCalloutRecipes, ApiServiceRecipes, CalloutRecipes)
+**See** [AtFutureRecipes](https://github.com/trailheadapps/apex-recipes/wiki/AtFutureRecipes)
+
+
+**See** [QueueableWithCalloutRecipes](https://github.com/trailheadapps/apex-recipes/wiki/QueueableWithCalloutRecipes)
+
+
+**See** [ApiServiceRecipes](https://github.com/trailheadapps/apex-recipes/wiki/ApiServiceRecipes)
+
+
+**See** [CalloutRecipes](https://github.com/trailheadapps/apex-recipes/wiki/CalloutRecipes)
 
 ## Constructors
 ### `public RestClient(String namedCredential)`

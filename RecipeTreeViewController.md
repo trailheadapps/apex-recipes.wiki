@@ -10,7 +10,7 @@ component with recipe and group information
 **Group** Shared Code
 
 
-**See** [ApexClassUtilities](./ApexClassUtilities.md)
+**See** [ApexClassUtilities](https://github.com/trailheadapps/apex-recipes/wiki/ApexClassUtilities)
 
 ## Fields
 

@@ -11,7 +11,7 @@ web service response JSON to Apex objects.
 **Group** Integration Recipes
 
 
-**See** [ApiServiceRecipes](./ApiServiceRecipes.md)
+**See** [ApiServiceRecipes](https://github.com/trailheadapps/apex-recipes/wiki/ApiServiceRecipes)
 
 ## Fields
 

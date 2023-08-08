@@ -9,7 +9,7 @@ This class utilizes the custom RestClient from the Shared Code group.
 
 **Inheritance**
 
-[RestClient](../Shared-Code/RestClient.md)
+[RestClient](https://github.com/trailheadapps/apex-recipes/wiki/RestClient)
  &gt; 
 CalloutRecipes
 
@@ -17,7 +17,7 @@ CalloutRecipes
 **Group** Integration Recipes
 
 
-**See** [RestClient](../Shared-Code/RestClient.md)
+**See** [RestClient](https://github.com/trailheadapps/apex-recipes/wiki/RestClient)
 
 ## Constructors
 ### `public CalloutRecipes(String namedCredential)`

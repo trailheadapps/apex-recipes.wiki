@@ -37,7 +37,7 @@ See CalloutRecipes for examples on how to call the custom REST endpoint.
 **Group** Integration Recipes
 
 
-**See** [CanTheUser](../Security-Recipes/CanTheUser.md)
+**See** [CanTheUser](https://github.com/trailheadapps/apex-recipes/wiki/CanTheUser)
 
 ## Fields
 

@@ -36,7 +36,7 @@ with multiple methods.
 
 **Inheritance**
 
-[TriggerHandler](../Shared-Code/TriggerHandler.md)
+[TriggerHandler](https://github.com/trailheadapps/apex-recipes/wiki/TriggerHandler)
  &gt; 
 MetadataTriggerHandler
 
@@ -44,7 +44,7 @@ MetadataTriggerHandler
 **Group** Trigger Recipes
 
 
-**See** [TriggerHandler](../Shared-Code/TriggerHandler.md)
+**See** [TriggerHandler](https://github.com/trailheadapps/apex-recipes/wiki/TriggerHandler)
 
 ## Constructors
 ### `public MetadataTriggerHandler()`

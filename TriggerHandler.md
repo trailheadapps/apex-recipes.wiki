@@ -10,7 +10,10 @@ Originally by Kevin O'Hara github.com/kevinohara80/sfdc-trigger-framework
 **Group** Shared Code
 
 
-**See** [AccountTriggerHandler, PlatformEventRecipesTriggerHandler](AccountTriggerHandler, PlatformEventRecipesTriggerHandler)
+**See** [AccountTriggerHandler](https://github.com/trailheadapps/apex-recipes/wiki/AccountTriggerHandler)
+
+
+**See** [PlatformEventRecipesTriggerHandler](https://github.com/trailheadapps/apex-recipes/wiki/PlatformEventRecipesTriggerHandler)
 
 ## Constructors
 ### `public TriggerHandler()`

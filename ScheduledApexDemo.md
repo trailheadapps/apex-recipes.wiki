@@ -9,7 +9,7 @@ A demo class to be scheduled by ScheduledApexRecipes
 **Group** Async Apex Recipes
 
 
-**See** [ScheduledApexRecipes](./ScheduledApexRecipes.md)
+**See** [ScheduledApexRecipes](https://github.com/trailheadapps/apex-recipes/wiki/ScheduledApexRecipes)
 
 ## Fields
 

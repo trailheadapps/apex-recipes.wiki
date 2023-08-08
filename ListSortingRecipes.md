@@ -9,7 +9,13 @@ Demonstrates how to sort lists with custom ordering logic
 **Group** Collection Recipes
 
 
-**See** [ListUtils, SortableAccount, SObjectStringFieldComparator](ListUtils, SortableAccount, SObjectStringFieldComparator)
+**See** [ListUtils](https://github.com/trailheadapps/apex-recipes/wiki/ListUtils)
+
+
+**See** [SortableAccount](https://github.com/trailheadapps/apex-recipes/wiki/SortableAccount)
+
+
+**See** [SObjectStringFieldComparator](https://github.com/trailheadapps/apex-recipes/wiki/SObjectStringFieldComparator)
 
 ## Methods
 ### `public static sortAccountsWithSortableWrapper(List<Account> accounts)`

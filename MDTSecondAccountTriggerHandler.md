@@ -10,12 +10,12 @@ trigger handler classes ordered by and controlled by custom metadata.
 
 **Inheritance**
 
-[TriggerHandler](../Shared-Code/TriggerHandler.md)
+[TriggerHandler](https://github.com/trailheadapps/apex-recipes/wiki/TriggerHandler)
  &gt; 
 MDTSecondAccountTriggerHandler
 
 
-**See** [MetadataTriggerHandler](../Trigger-Recipes/MetadataTriggerHandler.md)
+**See** [MetadataTriggerHandler](https://github.com/trailheadapps/apex-recipes/wiki/MetadataTriggerHandler)
 
 ## Fields
 

@@ -10,7 +10,7 @@ related to the one being viewed
 **Group** Shared Code
 
 
-**See** [ApexClassUtilities](./ApexClassUtilities.md)
+**See** [ApexClassUtilities](https://github.com/trailheadapps/apex-recipes/wiki/ApexClassUtilities)
 
 ## Methods
 ### `public static getRelatedClasses(String mainClassName)`

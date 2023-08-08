@@ -9,7 +9,7 @@ trigger handler framework found in Shared Code/TriggerHandler.cls
 
 **Inheritance**
 
-[TriggerHandler](../Shared-Code/TriggerHandler.md)
+[TriggerHandler](https://github.com/trailheadapps/apex-recipes/wiki/TriggerHandler)
  &gt; 
 AccountTriggerHandler
 
@@ -17,7 +17,10 @@ AccountTriggerHandler
 **Group** Trigger Recipes
 
 
-**See** [TriggerHandler, AccountServiceLayer](TriggerHandler, AccountServiceLayer)
+**See** [TriggerHandler](https://github.com/trailheadapps/apex-recipes/wiki/TriggerHandler)
+
+
+**See** [AccountServiceLayer](https://github.com/trailheadapps/apex-recipes/wiki/AccountServiceLayer)
 
 ## Constructors
 ### `public AccountTriggerHandler()`

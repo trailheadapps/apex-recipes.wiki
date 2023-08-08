@@ -25,7 +25,10 @@ ApexSharingViolation warning.
 **Group** Email Recipes
 
 
-**See** [Safely, FilesRecipes](Safely, FilesRecipes)
+**See** [Safely](https://github.com/trailheadapps/apex-recipes/wiki/Safely)
+
+
+**See** [FilesRecipes](https://github.com/trailheadapps/apex-recipes/wiki/FilesRecipes)
 
 ## Methods
 ### `public handleInboundEmail(Messaging email, Messaging envelope)`
@@ -46,7 +49,7 @@ Messaging.InboundEmailHandler interface has one required method - handleInboundE
 |Messaging|`Messaging.InboundEmailResult`|
 
 
-**See** [FilesRecipes](../Files-Recipes/FilesRecipes.md)
+**See** [FilesRecipes](https://github.com/trailheadapps/apex-recipes/wiki/FilesRecipes)
 
 ### `private createFilesByEmailAttachments(List<Messaging.inboundEmail.BinaryAttachment> inboundAttachments, Id contactId)`
 

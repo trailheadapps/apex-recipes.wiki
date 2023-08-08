@@ -9,7 +9,7 @@ log messages.
 
 **Inheritance**
 
-[TriggerHandler](../Shared-Code/TriggerHandler.md)
+[TriggerHandler](https://github.com/trailheadapps/apex-recipes/wiki/TriggerHandler)
  &gt; 
 LogTriggerHandler
 
@@ -17,7 +17,7 @@ LogTriggerHandler
 **Group** Trigger Recipes
 
 
-**See** [Log](../Shared-Code/Log.md)
+**See** [Log](https://github.com/trailheadapps/apex-recipes/wiki/Log)
 
 ## Constructors
 ### `public LogTriggerHandler()`

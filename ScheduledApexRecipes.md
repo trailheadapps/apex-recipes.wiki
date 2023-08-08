@@ -17,7 +17,10 @@ https://sfdc.co/scheduled-apex
 **Group** Async Apex Recipes
 
 
-**See** [ScheduledApexDemo, BatchApexRecipes](ScheduledApexDemo, BatchApexRecipes)
+**See** [ScheduledApexDemo](https://github.com/trailheadapps/apex-recipes/wiki/ScheduledApexDemo)
+
+
+**See** [BatchApexRecipes](https://github.com/trailheadapps/apex-recipes/wiki/BatchApexRecipes)
 
 ## Fields
 

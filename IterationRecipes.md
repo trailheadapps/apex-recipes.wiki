@@ -9,7 +9,7 @@ Demonstrates how to iterate on lists and sets
 **Group** Collection Recipes
 
 
-**See** [IterableApiClient](../Miscellaneous/IterableApiClient.md)
+**See** [IterableApiClient](https://github.com/trailheadapps/apex-recipes/wiki/IterableApiClient)
 
 ## Methods
 ### `public static iterateOnAccountList(List<Account> accounts)`

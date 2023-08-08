@@ -11,7 +11,7 @@ See SObjectStringFieldComparator for tests.
 **Group** Shared Code
 
 
-**See** [SObjectStringFieldComparator](./SObjectStringFieldComparator.md)
+**See** [SObjectStringFieldComparator](https://github.com/trailheadapps/apex-recipes/wiki/SObjectStringFieldComparator)
 
 ## Methods
 ### `public static sort(List<Object> objects, Comparator comparator)`

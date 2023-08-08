@@ -12,7 +12,7 @@ by the AccountTriggerHandler
 **Group** Shared Code
 
 
-**See** [AccountTriggerHandler](../Trigger-Recipes/AccountTriggerHandler.md)
+**See** [AccountTriggerHandler](https://github.com/trailheadapps/apex-recipes/wiki/AccountTriggerHandler)
 
 ## Fields
 
